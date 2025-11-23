@@ -1,0 +1,72 @@
+{
+  "sender": "3h6hM3wukdyysbKtxykYf6CAM9Eukxecbh39pRjWAWATRQU6grwvk2xTHkbiEaeAGDJ5YciY3k1uK67XxF7tZmYY",
+  "receiver": "4M1Vt9sXZQ5xLtCGycCREMKiaLS4BRaCSku7gSqy919K",
+  "intermediates": [
+    {
+      "publicKey": "DUe4dBQSvaxbAvkTEEAHKHqTYFWSAnofQRU5RTmxxdSg",
+      "secretKeyBase58": "hnU8b3hh5ayN2Kyp121Tj5jnAbi5pEoqcxHkdNfd7oWmV8nC37rSGS8zeFSUPyb3Pmiuv24UC7E5hRUyvB6A3nx",
+      "note": "UNENCRYPTED private key (base58) - devnet testing only",
+      "filepath": "C:\\Users\\Sayler\\Desktop\\drain\\strona3\\realtime-server\\utils\\chain_logs\\wallet-DUe4dBQSvaxbAvkTEEAHKHqTYFWSAnofQRU5RTmxxdSg.json"
+    },
+    {
+      "publicKey": "7uFUG4FNrJWE66r6xCQs1Vj7VgjWAcDyUCkxrwg6zZiu",
+      "secretKeyBase58": "2QTK1ycNjYgQLAFqgHmJjt3oZAx7hPFzxXKP25vEJeqdMci52Rr8JMc9mmcZ8H3LnvHD97hRi3vcFcBzaWx4Chc1",
+      "note": "UNENCRYPTED private key (base58) - devnet testing only",
+      "filepath": "C:\\Users\\Sayler\\Desktop\\drain\\strona3\\realtime-server\\utils\\chain_logs\\wallet-7uFUG4FNrJWE66r6xCQs1Vj7VgjWAcDyUCkxrwg6zZiu.json"
+    },
+    {
+      "publicKey": "BjgtZr5of957xePnn1dwXH1rbdBfKdDDE8LJAfd87gCm",
+      "secretKeyBase58": "3M89tVo2wpGokMEMPuwC5i8y1MydfpKsb62EtnjQPtMfQjnJGxHWPQwfucsCETmyxRKayV9P3Hi4fZ4E5xaYuyjs",
+      "note": "UNENCRYPTED private key (base58) - devnet testing only",
+      "filepath": "C:\\Users\\Sayler\\Desktop\\drain\\strona3\\realtime-server\\utils\\chain_logs\\wallet-BjgtZr5of957xePnn1dwXH1rbdBfKdDDE8LJAfd87gCm.json"
+    },
+    {
+      "publicKey": "3uheP7ZfnpJDGo4UUxwHrw2VwGuEr6PN9jLjapG8YpBj",
+      "secretKeyBase58": "2CxUtbT4hqsMkD24XxhdKzsMLr9tqzyZmeEnm7SzMwVNsUiyNpW9djpYddYmdQJeprD5GFgFBuAp1sKJPfEbMsJq",
+      "note": "UNENCRYPTED private key (base58) - devnet testing only",
+      "filepath": "C:\\Users\\Sayler\\Desktop\\drain\\strona3\\realtime-server\\utils\\chain_logs\\wallet-3uheP7ZfnpJDGo4UUxwHrw2VwGuEr6PN9jLjapG8YpBj.json"
+    },
+    {
+      "publicKey": "92Y2HWXiWB6A262r4ydvxVoUwMfib1GFZWmv6UNV4w7s",
+      "secretKeyBase58": "5QSv5CufjuXZabDYXLnNSC1kMahRK77rQVAP4ePmmYcWNE6TkykpFB9J3PhQopbwsW6DcaZxHp8eE8B2zwqcdRVw",
+      "note": "UNENCRYPTED private key (base58) - devnet testing only",
+      "filepath": "C:\\Users\\Sayler\\Desktop\\drain\\strona3\\realtime-server\\utils\\chain_logs\\wallet-92Y2HWXiWB6A262r4ydvxVoUwMfib1GFZWmv6UNV4w7s.json"
+    },
+    {
+      "publicKey": "H1MWYMrneub5VQJpYAj4FCfqGBMPJg3LhiGDdVJFzTpY",
+      "secretKeyBase58": "4bSosNdtejcbNTXtvgn8w9rDCWUxHVVx3sJH4jcGj7pDkR1PGEi1NrB6LwEqnYQabXEU8cB6ANo97L89PH5QeNPn",
+      "note": "UNENCRYPTED private key (base58) - devnet testing only",
+      "filepath": "C:\\Users\\Sayler\\Desktop\\drain\\strona3\\realtime-server\\utils\\chain_logs\\wallet-H1MWYMrneub5VQJpYAj4FCfqGBMPJg3LhiGDdVJFzTpY.json"
+    },
+    {
+      "publicKey": "B9szdvZPSaa6wmsNzirhHimxzDd9MC984JBu4hesCFA9",
+      "secretKeyBase58": "wViorasEwojQgGq2e6TrxTHv2ESWdGRiTnDa1aoA5GKQCy1Rk6pFepkyZ8xK5iueUBDiZWpT2GUQNgg7o5xxeFT",
+      "note": "UNENCRYPTED private key (base58) - devnet testing only",
+      "filepath": "C:\\Users\\Sayler\\Desktop\\drain\\strona3\\realtime-server\\utils\\chain_logs\\wallet-B9szdvZPSaa6wmsNzirhHimxzDd9MC984JBu4hesCFA9.json"
+    },
+    {
+      "publicKey": "2H5AK5BmBVvJwHsYF2xFwZ16uJJ8RjoN82gUimsQApPh",
+      "secretKeyBase58": "475LRxZBU2GaBBDQ9izTviBVidzgtHVRPUfP7YEa9vxwfFKP9hgCWxb68X2qNLevvEN1B5iAzaYfWMcWXUK8ZV9h",
+      "note": "UNENCRYPTED private key (base58) - devnet testing only",
+      "filepath": "C:\\Users\\Sayler\\Desktop\\drain\\strona3\\realtime-server\\utils\\chain_logs\\wallet-2H5AK5BmBVvJwHsYF2xFwZ16uJJ8RjoN82gUimsQApPh.json"
+    },
+    {
+      "publicKey": "CF5s7SMkFvDoeS4Ey1ZEYapru6xH2xzhxLdWWFKMikJh",
+      "secretKeyBase58": "37QeTg2Mf8PvWAUp8qWzbod3Q19wYRXh2G7uo8LCikBPjezbVJDJ868CLnw6n9wfk7fWqyu2s6jaDSW3gGQMRL8M",
+      "note": "UNENCRYPTED private key (base58) - devnet testing only",
+      "filepath": "C:\\Users\\Sayler\\Desktop\\drain\\strona3\\realtime-server\\utils\\chain_logs\\wallet-CF5s7SMkFvDoeS4Ey1ZEYapru6xH2xzhxLdWWFKMikJh.json"
+    },
+    {
+      "publicKey": "EWaAccNq86MgjEKEUNFu4ctMnxWAs2AHKgrkANAotKt6",
+      "secretKeyBase58": "38YVWxJXqpDYFGP4PVQyL9n5qL3vZschnACW5C3MsBFmRaa3SUQyU6xcyrfaVXuFw2APJgzPV8MVi4F6E88VowPp",
+      "note": "UNENCRYPTED private key (base58) - devnet testing only",
+      "filepath": "C:\\Users\\Sayler\\Desktop\\drain\\strona3\\realtime-server\\utils\\chain_logs\\wallet-EWaAccNq86MgjEKEUNFu4ctMnxWAs2AHKgrkANAotKt6.json"
+    }
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "error": "publicKey.toBase58 is not a function"
+    }
+  ]
+}

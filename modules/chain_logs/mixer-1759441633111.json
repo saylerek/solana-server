@@ -1,0 +1,51 @@
+{
+  "started": "2025-10-02T21:47:08.757Z",
+  "rpc": "https://api.devnet.solana.com",
+  "initialPub": "GKGfR88NgDj9zn1pmadxksTxeym3oyrNc8MWbfDTQa22",
+  "initialBalance": 640318183,
+  "feeEstimate": 5000,
+  "splits": [
+    15472381,
+    624840802
+  ],
+  "paths": [
+    {
+      "branch": 0,
+      "hop": 0,
+      "from": "GKGfR88NgDj9zn1pmadxksTxeym3oyrNc8MWbfDTQa22",
+      "to": "GaRs2cT6gXqPvKAu6dkqb7CuXrcwVm9ZsT7JNovLZPNb",
+      "lamports": 15472381,
+      "sig": "YpK3xMn8xMGPju21Ryy6ddDyA7MJ7HKrEWKhgBKvMg7NYt5LQtUEuHiBBzFdw8qzNJMmYEjtHqVBBRLqBA1bz81"
+    },
+    {
+      "branch": 0,
+      "hop": 1,
+      "from": "GaRs2cT6gXqPvKAu6dkqb7CuXrcwVm9ZsT7JNovLZPNb",
+      "to": "62Y2xkNqt7BNxp9KTvRANZT7d8Yf3EdFAXJGGUHXzHJH",
+      "lamportsSent": 15467381,
+      "sig": "rfXPhB9QzMAyyXZZDmC4W7nUFzmg8nHLwTWfJP3hCevmFohRGXhRodzYcdJriTQfMyaWZHvkGT3ASDDAKHCTmmZ"
+    },
+    {
+      "branch": 0,
+      "hop": 2,
+      "from": "62Y2xkNqt7BNxp9KTvRANZT7d8Yf3EdFAXJGGUHXzHJH",
+      "to": "CEaDpeR8atm9xXqfnihss9NMTv7adsbX8gcTuv49Fmkn",
+      "lamportsSent": 15462381,
+      "sig": "36Z8PhNsSMCqeiUNSHFBGptcU73C6wUJ8QREtjZaAWQkG8FV17oNj3rJn5BDAF6iKvHaLbrzbQeWsLGTd3cHzBwP"
+    },
+    {
+      "branch": 0,
+      "hop": "final",
+      "from": "CEaDpeR8atm9xXqfnihss9NMTv7adsbX8gcTuv49Fmkn",
+      "to": "4M1Vt9sXZQ5xLtCGycCREMKiaLS4BRaCSku7gSqy919K",
+      "lamportsSent": 15457381,
+      "sig": "Yfg7SqoDiWwv4W9Xfcbie7DTKxnjbgBSKC4trYYqPdm74tBDAXgLCWRmoZjaeUSY6M6S2q3ss7VHJ7KDwTCBp7Q"
+    },
+    {
+      "branch": 1,
+      "hop": 0,
+      "error": "Error: Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1. \nLogs: \n[\n  \"Program 11111111111111111111111111111111 invoke [1]\",\n  \"Transfer: insufficient lamports 624835802, need 624840802\",\n  \"Program 11111111111111111111111111111111 failed: custom program error: 0x1\"\n]. \nCatch the `SendTransactionError` and call `getLogs()` on it for full details."
+    }
+  ],
+  "finished": "2025-10-02T21:47:13.111Z"
+}

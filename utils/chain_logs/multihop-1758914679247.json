@@ -1,0 +1,30 @@
+{
+  "sender": "TWÓJ_SEKRET",
+  "receiver": "4M1Vt9sXZQ5xLtCGycCREMKiaLS4BRaCSku7gSqy919K",
+  "intermediates": [
+    {
+      "publicKey": "FmHRVNYvSUw9R6q2wXHkSh6g6vZjweWGR16zkEmgtbzT",
+      "secretKeyBase58": "38UZumPusu9T9BNyAC6AqKmEWDuo9Ck12hvLjqJg6UCt4TpuV7pXpbozv1fbJ59CmpabjWRns73Nqr579q5Yxp4b",
+      "note": "UNENCRYPTED private key (base58) - devnet testing only",
+      "filepath": "C:\\Users\\Sayler\\Desktop\\drain\\strona3\\realtime-server\\utils\\chain_logs\\wallet-FmHRVNYvSUw9R6q2wXHkSh6g6vZjweWGR16zkEmgtbzT.json"
+    },
+    {
+      "publicKey": "9AzdhsPb6A8qxhnPq8dTq8udVuzy4QxWZwjrcaWYbnMj",
+      "secretKeyBase58": "5vbcvPY2HXEw23MyNia71BNTb7iZyMMfgmoj9zMTZD5b2hjW9iYZTUZ81YDQeGsdrN4ocqfosLA7nxKhMv5Wm65T",
+      "note": "UNENCRYPTED private key (base58) - devnet testing only",
+      "filepath": "C:\\Users\\Sayler\\Desktop\\drain\\strona3\\realtime-server\\utils\\chain_logs\\wallet-9AzdhsPb6A8qxhnPq8dTq8udVuzy4QxWZwjrcaWYbnMj.json"
+    },
+    {
+      "publicKey": "BBeipYtzyPt1QnnKK81H3Ys2kVTqyYKXjVq37tBTFYxi",
+      "secretKeyBase58": "2oY9XxBXGzc8whfTHSP8v2VX2Dsiku2cQvG3hoofkaobQchPtbRAU2bDTnB7Mt6quPDarhHzzJgs6KZxWeBBA5KY",
+      "note": "UNENCRYPTED private key (base58) - devnet testing only",
+      "filepath": "C:\\Users\\Sayler\\Desktop\\drain\\strona3\\realtime-server\\utils\\chain_logs\\wallet-BBeipYtzyPt1QnnKK81H3Ys2kVTqyYKXjVq37tBTFYxi.json"
+    }
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "error": "Non-base58 character"
+    }
+  ]
+}
